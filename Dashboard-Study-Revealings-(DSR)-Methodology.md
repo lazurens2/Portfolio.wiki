@@ -16,13 +16,13 @@ So how does one begin to incorporate these ideas with DSR and build an applicati
 ### Dashboard
 The Dashboard page gives the most important information and has the least amount of interactivity (clicking). It is mostly to help data scientists scan for status updates and macro changes. If the data scientist have only a minute or two to get the overall status of the business predictive modeling this is where they would do it to see the big picture of the raw data. It’s a starting off point, like a table of contents -you get an idea of what is available and then head off to other parts of the application based on what you have see here.
 
-Template Guidance:
+#### Template Guidance:
 * Keep the information general and high level
 * Just a few KPIs (not 25)
 * Give a few basic filtering options but not many
 * Have a hierarchy to your information to make scanning easy
 * The most important information should be larger than your least important information.
  
-
+### Study
 
 ![DSR+P](https://user-images.githubusercontent.com/48279474/54601874-6edf4880-4a40-11e9-9d92-485ca34e82ec.png)
