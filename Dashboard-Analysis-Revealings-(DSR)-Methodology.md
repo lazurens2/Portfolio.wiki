@@ -10,4 +10,19 @@ This was the real beginning of the field of Human Computer Interaction (HCI). HC
 
 Early models of this exchange had people thinking just like machines. Input, Processing, Output. We would get information (input), we process it, and then we would output something. Very mechanical. While this is close to how we operate a better model was created by Claude Shannon the “father of information theory.”
 
+## DSR
+So how does one begin to incorporate these ideas with DSR and build an application? Let's start with the Dashboard page.
+
+### Dashboard
+The Dashboard page gives the most important information and has the least amount of interactivity (clicking). It is mostly to help data scientists scan for status updates and macro changes. If the data scientist have only a minute or two to get the overall status of the business predictive modeling this is where they would do it to see the big picture of the raw data. It’s a starting off point, like a table of contents -you get an idea of what is available and then head off to other parts of the application based on what you have see here.
+
+Template Guidance:
+* Keep the information general and high level
+* Just a few KPIs (not 25)
+* Give a few basic filtering options but not many
+* Have a hierarchy to your information to make scanning easy
+* The most important information should be larger than your least important information.
+ 
+
+
 ![DSR+P](https://user-images.githubusercontent.com/48279474/54601874-6edf4880-4a40-11e9-9d92-485ca34e82ec.png)
