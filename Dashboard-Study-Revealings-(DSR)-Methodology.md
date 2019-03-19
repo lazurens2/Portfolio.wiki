@@ -16,7 +16,7 @@ So how does one begin to incorporate these ideas with DSR and build an applicati
 ### Dashboard
 The Dashboard page gives the most important information and has the least amount of interactivity (clicking). It is mostly to help data scientists scan for status updates and macro changes. If the data scientist have only a minute or two to get the overall status of the business predictive modeling this is where they would do it to see the big picture of the raw data. It’s a starting off point, like a table of contents -you get an idea of what is available and then head off to other parts of the application based on what you have see here.
 
-#### Template Guidance:
+#### Guidance:
 * Keep the information general and high level
 * Just a few KPIs (not 25)
 * Give a few basic filtering options but not many
@@ -24,5 +24,21 @@ The Dashboard page gives the most important information and has the least amount
 * The most important information should be larger than your least important information.
  
 ### Study
+Analysis pages are more interactive, they help the data scientist explore their data and look for answers to questions they may have formed on the dashboard page. Study pages are where you come to spend more time and interact with the application on a deeper level to explore the data. Typically each page has a part of the business and thus, and part of the raw data it is exploring or a specific technical objective **(such as a page just for Comparative Analysis)**.
+
+#### Guidance:
+* Put in additional filters/list boxes
+* Regroup information so an entire page is about a particular theme or topic
+* Pages can scroll vertically but not so long pages (the boring stuff of notebooks)
+* Introduce more charts and tables
 
 ![DSR+P](https://user-images.githubusercontent.com/48279474/54601874-6edf4880-4a40-11e9-9d92-485ca34e82ec.png)
+
+### Notebooks Limitations to implement DSR+P: 
+* Not modular
+* Not Scalable
+* Gets heavier and slower with the evolution of data and code
+* Code should be used to create complex specific visuals
+* Complicated libraries like ggplot2 and pyplot to create casual local visuals
+* Debugging time for visualization
+* No or less interactivity
