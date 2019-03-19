@@ -1,7 +1,8 @@
 Welcome to the Portfolio !
 Here I demonstrate my ideas about Data Science and Predictive Modeling
 
-Recently I designed a Method to shape and clarify the process of Predctive Modeling
+Recently I designed a Method to shape and clarify the process of **Predctive Modeling**, I called it **DSR+P**
+
 * D : Dashboard
 * S : Study
 * R : Revealings
