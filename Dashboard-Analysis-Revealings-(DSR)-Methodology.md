@@ -10,3 +10,4 @@ This was the real beginning of the field of Human Computer Interaction (HCI). HC
 
 Early models of this exchange had people thinking just like machines. Input, Processing, Output. We would get information (input), we process it, and then we would output something. Very mechanical. While this is close to how we operate a better model was created by Claude Shannon the “father of information theory.”
 
+![DSR+P](https://user-images.githubusercontent.com/48279474/54601874-6edf4880-4a40-11e9-9d92-485ca34e82ec.png)
