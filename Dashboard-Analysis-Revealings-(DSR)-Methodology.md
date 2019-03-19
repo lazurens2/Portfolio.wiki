@@ -1,0 +1,7 @@
+## Introduction
+The Dashboard, Study, Revealings and Presentation (DSR+P) methodology is a foundation you can build all of your applications on while still having room to be creative and learn the different areas of the data. In a nutshell you lead with a Dashboard page, followed by Study pages, and finish with Revealings pages. The system works on a few levels but to understand some of why it works we have to discuss how people interact with computers and how we perceive information.
+
+## Human Computer Interaction
+In the 1940s computers were used for military and scientific purposes. Their interfaces were enigmatic and users needed heavy trainings to understand how to operate them correctly, let alone how to get information from them.
+
+Fast forward to desktop computers of the 1980s & 90s when graphical user interfaces began to lower the barrier to entry so average people could use computersfor ordinary tasks. This was the real beginning of the field of Human Computer Interaction (HCI). HCI professionals study how people (users) interact with computers. Today there are computers everywhere (ATMs, train stations, tablets, smartphones, video games, etc.) which require very little to no training at all. All of these devices are the results of years of HCI researchguiding designers/developers on how to make great experiences. While computers may vary in purpose their universal purpose is to help us complete tasks. There is a transfer of information between the person and the computer that leads to action.
